@@ -102,7 +102,7 @@ function App() {
   if (loading) {
     return (
       <div className="splash-screen">
-        <img src="../public/assest/img/shape-14.png" alt="Logo" className="splash-logo" />
+        <img src="/assest/img/shape-14.png" alt="Logo" className="splash-logo" />
         <h1 className="splash-title">Little Learners </h1>
       </div>
     );
