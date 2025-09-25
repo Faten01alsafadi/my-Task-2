@@ -1,0 +1,250 @@
+.homeContainer {
+  display: flex;
+  width: 100%;
+  margin: auto;
+
+  align-items: center;
+  gap: 50px;
+}
+.home {
+  margin-top: 60px;
+}
+.textContainer {
+  width: 50%;
+  padding-bottom: 6px;
+  border-bottom: 2px solid rgba(38, 38, 38, 1);
+  p {
+    font-size: 18px;
+    white-space: nowrap;
+    
+  }
+}
+.imgContainer {
+    
+  width: 50%;
+  img {
+    width: 100%;
+  }
+}
+.textSectionContainer {
+  width: 50%;
+  height: 70%;
+}
+.ratedContainer {
+  display: flex;
+}
+.textSection {
+  h1 {
+    font-size: 40px;
+    text-align: start;
+    line-height: 130%;
+    font-weight: 800;
+    font-family: "Raleway", sans-serif;
+    span {
+      color: rgba(255, 141, 77, 1);
+    }
+  }
+  p {
+    text-align: start;
+    margin-top: 20px;
+  }
+}
+.ratedContainer {
+  padding: 20px 33px;
+  margin-top: 50px;
+  gap: 8px;
+  background-color: rgba(255, 239, 229, 1);
+  border: 2px solid rgba(38, 38, 38, 1);
+  border-radius: 10px;
+  box-shadow: 0 6px 0 1px rgba(255, 190, 153, 1);
+  h3 {
+    font-size: 34px;
+  }
+  div {
+    text-align: start;
+    width: 100%;
+    h3{
+    font-weight: 800;
+
+    }
+   
+  }
+}
+@media screen and (max-width: 480px) {
+  .homeContainer {
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+  }
+  .textContainer {
+    width: 90%;
+    margin: auto;
+    p {
+      font-size: 16px;
+      white-space: normal;
+    }
+  }
+  .imgContainer {
+    width: 100%;
+    img {
+      width: 100%;
+    }
+  }
+  .textSection {
+    width: 100%;
+    h1 {
+      font-size: 32px;
+      text-align: center;
+      line-height: 130%;
+      font-weight: 800;
+    }
+    p {
+      text-align: center;
+      margin-top: 20px;
+    }
+  }
+   .textContainer {
+    width: 90%;
+    margin: auto;
+    p {
+      font-size: 16px;
+      white-space: normal;
+    }
+  }
+  .textSectionContainer {
+    padding: 0 10px ;
+    width: 100%;
+    height: auto;
+  }
+    .ratedContainer {
+
+    width: 100%;
+    margin: 20px auto;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px 15px;
+    div{
+        border-top: 2px solid rgba(38, 38, 38, 1);
+        padding: 10px 0px ;
+        width: 85%;
+        
+    }
+    .firstRatedItem{
+        border: none;
+    }
+    h3 {
+        text-align: center;
+      font-size: 28px;
+    }
+  }
+}
+
+
+@media screen and (min-width: 481px) and (max-width:850px) {
+     .homeContainer {
+    flex-direction: column;
+    
+    gap: 20px;
+  }
+  .textContainer {
+    width: 60%;
+    margin: auto;
+    p {
+      font-size: 16px;
+      white-space: normal;
+    }
+  }
+  .imgContainer {
+    width: 100%;
+    img {
+      width: 100%;
+    }
+  }
+  .textSection {
+    width: 100%;
+    h1 {
+      font-size: 32px;
+      text-align: center;
+      line-height: 130%;
+      font-weight: 800;
+    }
+    p {
+      text-align: center;
+      margin-top: 20px;
+    }
+  }
+  .ratedContainer {
+   
+    width: 70%;
+    margin: 20px auto;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px 15px;
+    div{
+        border-top: 2px solid rgba(38, 38, 38, 1);
+        padding: 10px 0px ;
+        width: 85%;
+        
+    }
+    .firstRatedItem{
+        border: none;
+    }
+    h3 {
+        text-align: center;
+      font-size: 28px;
+    }
+  }
+  .textSectionContainer {
+    padding: 0 10px ;
+    width: 100%;
+    height: auto;
+  }
+    
+}
+
+@media screen and (min-width: 851px) and (max-width:1100px) {
+    
+      .textSection {
+    width: 100%;
+    h1 {
+      font-size: 30px;
+      text-align: start;
+      line-height: 130%;
+      font-weight: 800;
+    }
+    p {
+      text-align: start;
+      margin-top: 20px;
+    }
+  }
+    .textContainer {
+    width: 70%;
+   
+    p {
+      font-size: 16px;
+      white-space: normal;
+    }
+  }
+   .ratedContainer {
+ 
+    align-items: center;
+  
+    padding: 10px 15px;
+    div{
+     
+       text-align: start;
+        width: 85%;
+       
+    }
+    .firstRatedItem{
+        border: none;
+    }
+    h3 {
+   
+      font-size: 34px;
+      font-weight: 800;
+    }
+  }
+}

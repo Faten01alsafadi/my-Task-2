@@ -1,0 +1,56 @@
+
+.splash-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 174, 128, 1); 
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+ 
+  animation-delay: 2.2s; 
+}
+
+
+.splash-logo {
+  width: 70px;
+  animation: rotateLoad 1.3s linear infinite;
+}
+
+
+
+.splash-title {
+  margin-top: 20px;
+  font-size: 36px;
+  font-weight: bold;
+  opacity: 0;
+  animation: fadeIn 1.5s ease forwards;
+  animation-delay: 1s;
+  color: #303030 !important;
+
+
+}
+
+
+
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes rotateLoad {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}

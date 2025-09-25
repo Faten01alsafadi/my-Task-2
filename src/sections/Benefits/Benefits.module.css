@@ -1,0 +1,66 @@
+.benefits{
+    margin: 150px auto;
+
+    width: 100%;
+
+}
+.btnContainer{
+    width: 25%;
+    margin: auto;
+}
+.benefitText{
+    text-align: center;
+    
+    
+    width: 80%;
+    margin: auto;
+    h1{
+        margin-top: 14px;
+        font-size: 48px;
+        font-weight: 700;
+    }
+    p{
+        margin-bottom: 80px;
+    }
+}
+.BenefitsCards {
+   
+    width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  grid-template-rows: 1fr 1fr;  
+  gap: 24px; 
+  row-gap: 64px;
+}
+@media screen and (max-width: 768px) {
+    .benefits{
+    margin: 80px auto;
+
+    
+
+}
+    .BenefitsCards {
+        grid-template-columns: 1fr; 
+        grid-template-rows: repeat(6, 1fr); 
+        row-gap: 68px; 
+    }
+    .benefitText{
+        h1{
+            font-size: 38px;
+        }
+    }
+    .btnContainer{
+    width: 70%;
+    margin: auto;
+}
+    
+}
+
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+    .BenefitsCards {
+        grid-template-columns: repeat(2, 1fr) ; 
+        grid-template-rows: 1fr 1fr 1fr; 
+        row-gap: 68px; 
+    }
+    
+}

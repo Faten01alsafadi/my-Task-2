@@ -1,0 +1,157 @@
+.faqCard{
+    border: 2px solid rgba(38, 38, 38, 1);
+    padding: 34px 30px ;
+    border-radius: 10px;
+  position: relative;
+  background-color: inherit;
+  text-align: start;
+  height: 102px;
+
+  h4{
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 18px;
+
+    padding-bottom: 20px;
+    width: 90%;
+  }
+}
+.faqCardOpen{
+    
+    height: auto;
+    border: 2px solid rgba(38, 38, 38, 1);
+    padding: 34px 30px ;
+    border-radius: 10px;
+  position: relative;
+  background-color: rgba(255, 255, 255, 1);
+  text-align: start;
+  
+    h4{
+        border-bottom: 2px solid rgba(38, 38, 38, 1);
+            margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 18px;
+
+    padding-bottom: 20px;
+    width: 90%;
+    }
+}
+.minusLayer{
+    position: absolute;
+right: 25px;
+top: 25px;
+    .minus{
+    display: flex;
+        cursor: pointer;
+  width: 32px;
+    height: 32px;
+    background-color: rgba(255, 245, 240, 1);
+    border: 2px solid rgba(38, 38, 38, 1);
+    border-radius: 4px;
+    
+    justify-content: center;
+    align-items: center;
+
+}
+
+.plus{
+    width: 32px;
+    height: 32px;
+    background-color: rgba(255, 245, 240, 1);
+    border: 2px solid rgba(38, 38, 38, 1);
+    border-radius: 4px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+        cursor: pointer;
+
+}
+}
+
+.plusLayer{
+    position: absolute;
+right: 25px;
+top: 25px;
+.minus{
+    display: none;
+        cursor: pointer;
+  width: 32px;
+    height: 32px;
+    background-color: rgba(255, 245, 240, 1);
+    border: 2px solid rgba(38, 38, 38, 1);
+    border-radius: 4px;
+    
+    justify-content: center;
+    align-items: center;
+
+}
+.plus{
+    width: 32px;
+    height: 32px;
+    background-color: rgba(255, 245, 240, 1);
+    border: 2px solid rgba(38, 38, 38, 1);
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        cursor: pointer;
+
+}
+}
+.close{
+    max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+.open{
+      max-height: 500px; 
+  opacity: 1;
+   transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+ button{
+    background-color: inherit;
+    border: none;
+    cursor: pointer;
+}
+
+@media screen and (max-width : 768px) {
+    .faqCard{
+     
+        padding:15px !important;
+        
+     h4{
+        font-size: 18px;
+     }
+    }
+    .minusLayer{
+        top: 7px;
+        right : 7px;
+    }
+     .plusLayer{
+        top: 7px;
+        right : 7px;
+    }
+}
+@media screen and (min-width : 769px) and (max-width:1024px) {
+    .faqCard{
+     
+        padding:15px !important;
+        
+     h4{
+        font-size: 18px;
+     }
+    }
+    .minusLayer{
+        top: 15px;
+        right : 15px;
+    }
+     .plusLayer{
+        top: 15px;
+        right : 15px;
+    }
+    .FAQCardTitle{
+        padding: 4px;
+    }
+}

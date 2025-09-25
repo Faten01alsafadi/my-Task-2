@@ -1,0 +1,151 @@
+.slider {
+  width: 100%;
+  display: flex;
+  height: min-content;
+
+  align-items: center;
+  gap: 40px;
+  padding-bottom: 20px;
+  margin-top: 80px;
+  scroll-behavior: smooth;
+}
+.testimonialsCards {
+  width: 90%;
+  margin: auto;
+  display: flex;
+
+  gap: 40px;
+  row-gap: 40px;
+}
+
+.arrowBorder {
+    
+  border: 2px solid rgba(51, 51, 51, 1);
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 1);
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+cursor: pointer;
+  button {
+    border: none;
+    background-color: inherit;
+    cursor: pointer;
+
+    width: inherit;
+height: auto;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s ease;
+
+    img {
+      width: 60%;
+      height: auto;
+        transition: all 0.4s ease;
+    }
+  }
+}
+
+.arrowBorder:hover .rightArrow img {
+   transform:  scale(1.1) translateX(8px);
+  transition: all 0.4s ease;
+
+}
+.arrowBorder:hover .leftArrow img {
+   transform:  scale(1.1) translateX(-8px);
+  transition: all 0.4s ease;
+
+}
+
+
+/* mobile */
+
+.mobileArrows {
+  display: none;
+  gap: 20px;
+}
+
+.mobileArrows button {
+  border: 2px solid rgba(51, 51, 51, 1);
+  border-radius: 8px;
+  background-color: #fff;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  img{
+    transition: all 0.4s ease;
+  }
+}
+.mobileArrows button:hover {
+  background-color: rgba(255, 174, 128, 1);
+
+  transition: all 0.4s ease;
+}
+.mobileArrows button:hover img {
+  scale: 1.5;
+  filter: brightness(0) invert(1);
+  transition: all 0.4s ease;
+}
+.mobileArrows img {
+  width: 60%;
+}
+.mobileArrows .leftArrow:hover img {
+  transform:   translateX(-4px);
+  transition: all 0.4s ease;
+}
+.mobileArrows .rightArrow:hover img {
+   transform:  translateX(4px);
+  transition: all 0.4s ease;
+}
+
+
+@media screen and (max-width: 768px) {
+  .arrowBorder {
+    width: 36px;
+    height: 36px;
+    order: 2;
+    display: none;
+  }
+  .slider {
+    flex-direction: column;
+
+    align-items: center;
+     gap: 20px;
+  }
+  
+  .testimonialsCards {
+    order: 1;
+    justify-content: center;
+    width: 100%;
+  }
+
+  /* mobile */
+
+  .arrowBorder .arrowLeft,
+  .arrowRight {
+    display: none;
+  }
+
+  .mobileArrows {
+    order: 2;
+    display: flex;
+    justify-content: center;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 1024px){
+.slider{
+  gap: 10px;
+}
+  .testimonialsCards{
+gap: 20px;
+
+  }
+}

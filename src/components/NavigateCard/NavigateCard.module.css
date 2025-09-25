@@ -1,0 +1,80 @@
+.NavigateCard {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border: 2px solid rgba(38, 38, 38, 1);
+  border-radius: 10px;
+  padding: 60px 40px 40px 40px;
+  box-shadow: 4px 4px 0 2px rgba(30, 30, 30, 1);
+  background-color: rgba(255, 255, 255, 1);
+  transition: all 0.5s ease;
+  h3 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 24px;
+  }
+  p {
+    margin-top: 40px;
+  }
+  img {
+    width: inherit;
+  }
+}
+.NavigateCard:hover {
+      transform: translateY(10px);
+    transition: all 0.5s ease;
+     
+       
+      box-shadow: 6px 6px 5px 5px rgb(61, 61, 61);
+}
+.NavigateCard:hover .imgContainer img {
+      transform: translateY(-10px);
+    transition: all 0.5s ease;
+
+
+}
+
+.NavigateCardContainer {
+  text-align: center;
+}
+.imgContainer {
+  width: 85%;
+  margin: auto;
+}
+.btnContainer {
+  margin-top: 60px;
+  border: 2px solid rgba(38, 38, 38, 1);
+  border-radius: 8px;
+  background-color: rgba(255, 222, 204, 1);
+  box-shadow: 2px 2px 0 2px rgba(30, 30, 30, 1);
+  height: 63px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+button {
+  font-size: 18px;
+}
+
+@media screen and (max-width:768px) {
+    .imgContainer {
+  width: 100%;
+ 
+}
+.btnContainer {
+    height: 56px;
+}
+}
+@media screen and (min-width:769px) and  (max-width:1024px){
+    .imgContainer {
+  width: 100%;
+ 
+}
+.btnContainer {
+    height: 56px;
+}
+}
